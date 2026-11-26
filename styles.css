@@ -17,7 +17,7 @@
   --header-h: 4.25rem;
   --font-d: "Fraunces", "Iowan Old Style", "Palatino Linotype", Palatino, serif;
   --font-b: "Manrope", "Avenir Next", system-ui, sans-serif;
-  --vantage-teal: #2ec4b6;
+  --rocketnest-teal: #009dfe;
   --focus: #e7b4ae;
   color-scheme: dark;
 }
@@ -514,27 +514,27 @@ a { color: inherit; }
   max-width: 40rem;
 }
 
-/* Vantage footer — teal lives only here */
-.vantage-footer {
+/* RocketNest Design footer — teal lives only here */
+.rocketnest-footer {
   background: #0a0a0b;
   color: #f4f1ea;
   padding: 2.75rem 0 calc(2.5rem + env(safe-area-inset-bottom, 0px));
   margin-top: 0.5rem;
 }
-.vantage-inner {
+.rocketnest-inner {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 0.85rem;
 }
-.vantage-footer img {
+.rocketnest-footer img {
   width: min(280px, 72vw);
   height: auto;
   display: block;
 }
-.vantage-tag {
+.rocketnest-tag {
   margin: 0;
-  color: var(--vantage-teal);
+  color: var(--rocketnest-teal);
   font-weight: 700;
   letter-spacing: 0.14em;
   font-size: 0.78rem;
@@ -576,7 +576,7 @@ html[lang="th"] .kicker,
 html[lang="th"] .label,
 html[lang="th"] .visit-list dt,
 html[lang="th"] .theme-switch__label,
-html[lang="th"] .vantage-tag {
+html[lang="th"] .rocketnest-tag {
   letter-spacing: 0.04em;
   text-transform: none;
 }

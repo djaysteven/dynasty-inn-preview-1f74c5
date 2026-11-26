@@ -71,7 +71,7 @@
       "cmp.demo3": "Keeps the note, the open line, the email, and the address — in English and Thai.",
       "cmp.demo4": "Drops the placeholder strapline, the lorem button, and the stock background.",
       "cmp.demo5": "Does not add rooms, prices, amenities, testimonials, or a booking form.",
-      "cmp.foot": "Demo by Vantage. The inn’s words and photograph stay theirs."
+      "cmp.foot": "Demo by RocketNest Design. The inn’s words and photograph stay theirs."
     },
     th: {
       "meta.title": "ไดนาสตี้ อินน์ โฮเทล พัทยา",
@@ -141,7 +141,7 @@
       "cmp.demo3": "คงข้อความ บรรทัดสถานะ อีเมล และที่อยู่ ทั้งภาษาอังกฤษและภาษาไทย",
       "cmp.demo4": "เอาข้อความต้นแบบ ปุ่มลอเรม และภาพพื้นหลังสต็อกออก",
       "cmp.demo5": "ไม่เพิ่มห้อง ราคา สิ่งอำนวยความสะดวก คำชม หรือแบบฟอร์มจอง",
-      "cmp.foot": "เดโมโดย Vantage ข้อความและภาพถ่ายของโรงแรมยังเป็นของโรงแรม"
+      "cmp.foot": "เดโมโดย RocketNest Design ข้อความและภาพถ่ายของโรงแรมยังเป็นของโรงแรม"
     }
   };
 
